@@ -45,3 +45,9 @@ Diese Anleitung zeigt Schritt für Schritt, wie du Spotify-Playlists unter Windo
 * **Auf einen MP3-Player kopieren:** Markiere alle Dateien (`Strg` + `A`), kopiere sie (`Strg` + `C`) und füge sie auf dem Player ein (`Strg` + `V`).
 
 > **Hinweis:** Bitte beachte beim Herunterladen von Musik die jeweiligen Nutzungsbedingungen der Plattformen sowie das Urheberrecht (nur für den privaten Gebrauch).
+> ---
+
+## Anleitung als Word-Datei herunterladen
+
+👉 **[Spotify_Playlist_Download_Anleitung.docx](./Spotify_Playlist_Download_Anleitung.docx)**
+
