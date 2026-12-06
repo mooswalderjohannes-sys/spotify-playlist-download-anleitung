@@ -49,5 +49,5 @@ Diese Anleitung zeigt Schritt für Schritt, wie du Spotify-Playlists unter Windo
 
 ## Anleitung als Word-Datei herunterladen
 
-👉 **[Spotify_Playlist_Download_Anleitung.docx](./Spotify_Playlist_Download_Anleitung.docx)**
+ **[Spotify_Playlist_Download_Anleitung.docx](./Spotify_Playlist_Download_Anleitung.docx)**
 
